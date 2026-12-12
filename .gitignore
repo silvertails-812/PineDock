@@ -1,0 +1,9 @@
+# 빌드·테스트 산출물
+.build/
+.testcfg/
+shots/
+old/
+*.tmp
+# 배포 zip 은 GitHub Release 에 올린다
+dist/
+PineDock.exe
